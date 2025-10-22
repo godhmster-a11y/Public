@@ -17,3 +17,9 @@ header {
 main {
   padding: 2rem;
 }
+footer {
+  background-color: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 1rem;
+}
